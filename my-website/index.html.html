@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mahesh Chouhan | Connect & Grow</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <meta name="description" content="Connect with Mahesh Chouhan — learn affiliate marketing, grow your skills, and join the affiliate network." />
+
+  <style>
+    :root{
+      --bg1:#0f1724; /* deep blue */
+      --bg2:#3b0f6f; /* violet */
+      --card:#0b1220;
+      --accent:#24c26b;
+      --muted:#9aa4b2;
+      --glass: rgba(255,255,255,0.03);
+      --radius:14px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      background: linear-gradient(135deg,var(--bg1),var(--bg2));
+      color:#e6eef6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:32px;
+    }
+
+    .container{
+      width:100%;
+      max-width:920px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:18px;
+      padding:28px;
+      box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+      display:grid;
+      grid-template-columns: 1fr 420px;
+      gap:24px;
+      align-items:start;
+    }
+
+    @media (max-width:880px){
+      .container{grid-template-columns:1fr; padding:20px}
+    }
+
+    /* Left column */
+    .hero{
+      padding:8px 6px;
+    }
+    .site-title{
+      font-weight:700;
+      font-size:20px;
+      letter-spacing:0.2px;
+      color:#fff;
+      margin-bottom:6px;
+    }
+    .tagline{
+      font-size:28px;
+      font-weight:600;
+      margin:6px 0 14px;
+      line-height:1.1;
+    }
+    .sub{
+      color:var(--muted);
+      margin-bottom:18px;
+      font-size:15px;
+    }
+
+    .about{
+      background:var(--glass);
+      padding:16px;
+      border-radius:12px;
+      color:#eaf3ff;
+      line-height:1.5;
+      margin-bottom:18px;
+    }
+
+    .socials{
+      display:flex;
+      gap:10px;
+      margin-bottom:18px;
+      flex-wrap:wrap;
+    }
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:10px 14px;
+      border-radius:12px;
+      background:rgba(255,255,255,0.04);
+      color:#fff;
+      text-decoration:none;
+      font-weight:600;
+      transition:transform .12s ease, box-shadow .12s ease;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+    }
+    .btn:hover{transform:translateY(-4px)}
+    .btn.wa{background:linear-gradient(90deg,#20c36a,#15aab0); color:#041019}
+    .btn.youtube{background:linear-gradient(90deg,#ff4757,#ff7a6a)}
+    .btn.insta{background:linear-gradient(90deg,#f58529,#c13584)}
+    .btn.fb{background:linear-gradient(90deg,#1877f2,#0b66d0)}
+    .btn.telegram{background:linear-gradient(90deg,#2a9df4,#1b7ed6)}
+
+    /* Right column (form) */
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.015));
+      border-radius:var(--radius);
+      padding:18px;
+      border:1px solid rgba(255,255,255,0.03);
+    }
+    .card h3{margin:0 0 6px;font-size:18px}
+    .card p{margin:0 0 12px;color:var(--muted);font-size:14px}
+
+    form{display:flex;flex-direction:column; gap:12px}
+    input[type="text"], input[type="email"], input[type="tel"]{
+      width:100%;
+      padding:12px 14px;
+      border-radius:10px;
+      border:1px solid rgba(255,255,255,0.04);
+      background:rgba(255,255,255,0.02);
+      color:#f8fbff;
+      outline:none;
+      font-size:14px;
+    }
+    input::placeholder{color:rgba(255,255,255,0.45)}
+    .row{display:flex; gap:10px}
+    .row .col{flex:1}
+
+    .submit{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      padding:12px 14px;
+      background:var(--accent);
+      border:none;
+      color:#02110b;
+      font-weight:700;
+      border-radius:10px;
+      cursor:pointer;
+      font-size:15px;
+    }
+    .privacy{font-size:12px;color:var(--muted); margin-top:8px}
+
+    .footer{
+      margin-top:18px;
+      font-size:12px;
+      color:var(--muted);
+      text-align:center;
+      grid-column:1 / -1;
+    }
+
+    /* tiny helper */
+    .small{font-size:13px;color:var(--muted)}
+    .success{color:#a6f7c3}
+  </style>
+</head>
+<body>
+
+  <div class="container" role="main">
+    <!-- LEFT -->
+    <div class="hero" aria-labelledby="site-title">
+      <div class="site-title" id="site-title">Mahesh Chouhan | Connect & Grow</div>
+      <div class="tagline">Learn. Grow. Earn.</div>
+      <div class="sub">I’m Mahesh Chouhan — sharing knowledge, ideas, and opportunities to help you achieve financial and personal growth.</div>
+
+      <div class="about" aria-label="About Mahesh">
+        <strong>Hey there 👋</strong><br/>
+        I’m <strong>Mahesh Chouhan</strong>, a content creator and affiliate marketer passionate about helping others build online income streams and grow personally. Through videos and quick guides I share practical tips and real opportunities you can use right away.
+        <p class="small" style="margin-top:10px">Want to join my affiliate network or get free guidance? Connect below.</p>
+      </div>
+
+      <div class="socials" aria-label="Social links">
+        <!-- Replace the href values with your real links -->
+        <a class="btn wa" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener">
+          💬 Chat on WhatsApp
+        </a>
+        <a class="btn insta" href="https://instagram.com/yourusername" target="_blank" rel="noopener">
+          📸 Instagram
+        </a>
+        <a class="btn fb" href="https://facebook.com/yourusername" target="_blank" rel="noopener">
+          👍 Facebook
+        </a>
+        <a class="btn youtube" href="https://youtube.com/@yourchannelname" target="_blank" rel="noopener">
+          ▶️ YouTube
+        </a>
+        <a class="btn telegram" href="https://t.me/yourusername" target="_blank" rel="noopener">
+          📢 Telegram
+        </a>
+      </div>
+
+      <div class="small">Pro tip: Use the WhatsApp button for instant responses — it increases conversions.</div>
+    </div>
+
+    <!-- RIGHT (form) -->
+    <aside class="card" aria-labelledby="form-title">
+      <h3 id="form-title">Join My Affiliate Network</h3>
+      <p>Want to learn how to earn online through affiliate marketing? Fill the short form and I'll message you on WhatsApp to guide you.</p>
+
+      <form id="leadForm" autocomplete="off">
+        <input type="text" name="name" id="name" placeholder="Your name" required />
+        <input type="tel" name="phone" id="phone" placeholder="WhatsApp number (include country code)" required />
+        <input type="email" name="email" id="email" placeholder="Email (optional)" />
+        <button type="submit" class="submit" id="submitBtn">Submit & Connect</button>
+        <div class="privacy">We respect your privacy. Your information will never be shared.</div>
+        <div id="formMsg" class="small" style="margin-top:8px"></div>
+      </form>
+    </aside>
+
+    <div class="footer">
+      © 2025 Mahesh Chouhan | All Rights Reserved
+    </div>
+  </div>
+
+  <script>
+  (function(){
+    const form = document.getElementById('leadForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const msg = document.getElementById('formMsg');
+
+    // === CONFIG - REPLACE THESE VALUES ===
+    const WHATSAPP_NUMBER = '91XXXXXXXXXX'; // put your number here (country code + number, no + or dashes)
+    const AFTER_SUBMIT_REDIRECT_TO_WHATSAPP = true; // set false to redirect to thank you page instead
+    const THANK_YOU_URL = ''; // optional: if not using WhatsApp redirect, set a thank-you page URL
+
+    // ✅ Your real Formspree endpoint
+    const FORM_ENDPOINT = 'https://formspree.io/f/mldarwyk'; // <-- updated
+
+    // Simple helper to post data; if you don't want to save leads remotely, you can omit this fetch
+    async function postLead(data){
+      if(!FORM_ENDPOINT || FORM_ENDPOINT.includes('your_form_id')) return {ok:true}; // skip if not configured
+      try{
+        const resp = await fetch(FORM_ENDPOINT, {
+          method: 'POST',
+          headers: {'Content-Type':'application/json','Accept':'application/json'},
+          body: JSON.stringify(data)
+        });
+        return resp;
+      } catch(err){
+        console.warn('Lead post failed', err);
+        return {ok:false};
+      }
+    }
+
+    function validatePhoneNumber(phone){
+      // Basic check: at least 7 digits (accepts digits, spaces, +)
+      const digits = phone.replace(/\D/g,'');
+      return digits.length >= 7;
+    }
+
+    form.addEventListener('submit', async function(e){
+      e.preventDefault();
+      msg.textContent = '';
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+
+      if(!name){ msg.textContent = 'Please enter your name.'; return; }
+      if(!phone || !validatePhoneNumber(phone)){ msg.textContent = 'Please enter a valid WhatsApp number.'; return; }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending…';
+
+      const payload = {
+        name, phone, email, source: 'carrd-landing', timestamp: new Date().toISOString()
+      };
+
+      const res = await postLead(payload);
+
+      if(!res.ok && res.status !== undefined){
+        // if remote saving failed, still allow redirect but notify
+        msg.textContent = 'Could not save lead (server error). You will be redirected to WhatsApp.';
+        msg.style.color = '#ffd1a6';
+      } else {
+        msg.textContent = 'Thanks! Redirecting...';
+        msg.style.color = '#a6f7c3';
+      }
+
+      // build wa.me link with pre-filled message
+      const digitsOnly = phone.replace(/\D/g,'');
+      const waNumber = digitsOnly.startsWith('0') ? digitsOnly.replace(/^0+/,'') : digitsOnly;
+      const text = encodeURIComponent(`Hi Mahesh, I joined from your landing page. My name is ${name}.`);
+      const waLink = 'https://wa.me/' + (waNumber ? waNumber : WHATSAPP_NUMBER) + '?text=' + text;
+
+      // small delay for UX
+      setTimeout(()=>{
+        if(AFTER_SUBMIT_REDIRECT_TO_WHATSAPP){
+          window.location.href = waLink;
+        } else if(THANK_YOU_URL){
+          window.location.href = THANK_YOU_URL;
+        } else {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Submit & Connect';
+          msg.textContent = 'Submitted — thank you!';
+        }
+      }, 900);
+    });
+  })();
+</script>
+
+  <!--
+    NOTES:
+    1) Replace WHATSAPP_NUMBER and FORM_ENDPOINT at top of the script.
+    2) If you use Formspree: create a form there and replace the URL. Or use Zapier / Make to get leads into Google Sheets.
+    3) To add Facebook Pixel: paste the Pixel <script> code just before </head>.
+    4) To host on Carrd: if you have Carrd Pro (custom HTML embed), paste this. Otherwise use simple Carrd blocks and copy the text/buttons from this page.
+  -->
+</body>
+</html>
